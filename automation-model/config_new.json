@@ -1,0 +1,44 @@
+{
+  "render": {
+    "engine": "local",
+    "output_root": "./output_reels"
+  },
+  "channels": [
+    "https://www.youtube.com/feeds/videos.xml?channel_id=UCvCfpQXRXdJdL07pzTIA6Cw",
+    "https://www.youtube.com/feeds/videos.xml?channel_id=UCd09ztChTkJ9dlY6RLawSog"
+  ],
+  "channel_names": {
+    "UCvCfpQXRXdJdL07pzTIA6Cw": "Kai Cenat",
+    "UCd09ztChTkJ9dlY6RLawSog": "iShowSpeed"
+  },
+  "allowed_channels": [
+    "UCvCfpQXRXdJdL07pzTIA6Cw",
+    "UCd09ztChTkJ9dlY6RLawSog"
+  ],
+  "max_clips_per_video": 1,
+  "gameplay": {
+    "mode": "random",
+    "sources": [
+      "./gta_fn_gameplay/gta_loop.mp4",
+      "./gta_fn_gameplay/fn_loop.mp4"
+    ]
+  },
+  "reels_settings": {
+    "caption_template": "{title} #reels #viral #gaming #splitcreen",
+    "aspect_ratio": "9:16",
+    "share_to_feed": true,
+    "hashtag_suffix": "#reels #viral #gaming"
+  },
+  "upload": {
+    "daily_upload_limit": 10,
+    "post_delay_seconds": 900,
+    "ig_api_version": "v25.0"
+  },
+  "process_options": {
+    "target_clips": 1,
+    "clip_min_seconds": 20,
+    "clip_max_seconds": 60,
+    "caption_style": "karaoke",
+    "keep_local_copy": true
+  }
+}
